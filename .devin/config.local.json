@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Exec(git status)",
+      "Exec(git init)",
+      "Exec(git add)"
+    ]
+  }
+}
